@@ -40,3 +40,7 @@ Chat: https://www.screener.in/ai/chat/9W_W-DKDXOslZ5q8/
 | 04_Announcements | BEL_Q2FY27_Board_Meeting_Outcome_Results_30-Oct-2026.pdf | Announcement - 30 October 2026 | https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=94f70584-8a8f-47f2-bed8-30409cda4d4c.pdf |
 | 05_Credit_Ratings | BEL_ICRA_Rating_Rationale_15-Feb-2019.pdf | Credit Rating Report - 15 February 2019 | https://www.icra.in/Rationale/ShowRationaleReport/?Id=77683 |
 | 05_Credit_Ratings | BEL_ICRA_Rating_Rationale_20-Feb-2026.pdf | Credit Rating Report - 20 February 2026 | https://www.icra.in/Rationale/ShowRationaleReport/?Id=141065 |
+| 01_Annual_Reports | BEL_Annual_Report_FY15.pdf | Annual Report - 31 March 2015 (added in source check) | https://www.bseindia.com/HIS_ANN_RPT/HISTANNR/2015/BHARAT_ELECTRONICS_LTD-500049-MARCH-2015.PDF |
+| 01_Annual_Reports | BEL_Annual_Report_FY16.pdf | Annual Report - 31 March 2016 (added in source check) | https://www.bseindia.com/HIS_ANN_RPT/HISTANNR/2016/BHARAT_ELECTRONICS_LTD-500049-MARCH-2016.PDF |
+| 01_Annual_Reports | BEL_Annual_Report_FY17.pdf | Annual Report - 31 March 2017 (added in source check) | https://www.bseindia.com/HIS_ANN_RPT/HISTANNR/2017/BHARAT_ELECTRONICS_LTD-500049-MARCH-2017.PDF |
+| 01_Annual_Reports | BEL_Annual_Report_FY18.pdf | Annual Report - 31 March 2018 (added in source check) | https://www.bseindia.com/HIS_ANN_RPT/HISTANNR/2018/BHARAT_ELECTRONICS_LTD-500049-MARCH-2018.PDF |
